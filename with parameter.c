@@ -1,0 +1,45 @@
+#include <stdio.h>
+void add(int a,int b);
+void sub(int a,int b);
+void mul(int a,int b);
+void divi(int a,int b);
+
+
+void add(int a,int b)
+{
+    
+   
+    printf("%d\n",a+b);
+    
+}
+void sub(int a,int b)
+{
+ 
+    printf("%d\n",a-b);
+}
+    
+void mul(int a,int b) 
+{
+    printf("%d\n",a*b);
+}
+    
+void divi(int a,int b){
+
+    
+    printf("%d\n",a/b);
+}
+
+    
+    
+    
+
+int main()
+{
+    int x,y;
+    printf("Enter two numbers :");
+    scanf("%d %d",&x,&y);
+    add(x,y);
+    sub(x,y);
+    mul(x,y);
+    divi(x,y);
+}

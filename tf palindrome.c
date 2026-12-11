@@ -1,0 +1,29 @@
+#include <stdio.h>
+#include <stdbool.h>
+bool palindrome();
+bool palindrome(int n){
+    int c=n;
+    int rem=0,sum=0;
+    while(n>0){
+        rem=n%10;
+        sum=sum*10+rem;
+        n/=10;
+        
+    
+    }
+    return sum==c;
+    
+}
+int main()
+{
+    int n,og,rev;
+    printf("enter a number:");
+    scanf("%d",&n);
+    if(palindrome(n))
+    {
+        printf("true");
+    }
+    else{
+        printf("false");
+    }
+}
