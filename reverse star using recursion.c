@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main()
+{
+    void pattern(int n,int i,int j){
+        if(i>n){
+            return;
+    }
+    if(j<= n - i + 1 ){
+        printf("*");
+        pattern(n,i,j+1);
+    }
+    else{
+        printf("\n");
+        pattern(n,i+1,1);
+    }
+
+}
+int num;
+printf("enter the no:");
+scanf("%d",&num);
+pattern(num,1,1);
+    return 0;
+}
